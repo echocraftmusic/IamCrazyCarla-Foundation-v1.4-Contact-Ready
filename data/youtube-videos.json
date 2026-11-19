@@ -1,9 +1,25 @@
 {
   "channel_handle": "@10aahfro",
   "channel_id": "UC2wmlDZwxw4-RxtsyxSKHpA",
-  "last_checked_at": "2026-11-12T04:43:06.065992+00:00",
-  "updated_at": "2026-11-12T04:43:06.065992+00:00",
+  "last_checked_at": "2026-11-19T04:52:14.321620+00:00",
+  "updated_at": "2026-11-19T04:52:14.321620+00:00",
   "videos": [
+    {
+      "id": "NWE1aBkUrtk",
+      "title": "BLACK COMIC BOOK COUSINS TRIFUS AND WUUUNDA B.",
+      "published": "2026-11-13T15:48:26Z",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=NWE1aBkUrtk",
+      "thumbnail": "https://i.ytimg.com/vi/NWE1aBkUrtk/maxresdefault.jpg"
+    },
+    {
+      "id": "iPOSYYdg0iE",
+      "title": "Poetry with Sunshine and Aahfro10.  TONIGHT!",
+      "published": "2026-11-13T15:43:17Z",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=iPOSYYdg0iE",
+      "thumbnail": "https://i.ytimg.com/vi/iPOSYYdg0iE/maxresdefault.jpg"
+    },
     {
       "id": "r1mnqtXjIGU",
       "title": "YOU CAN DO ANYTHING!!!",
@@ -19,22 +35,6 @@
       "description": "",
       "url": "https://www.youtube.com/watch?v=548dxeLoSq0",
       "thumbnail": "https://i.ytimg.com/vi/548dxeLoSq0/maxresdefault.jpg"
-    },
-    {
-      "id": "4OcYSAtE1KA",
-      "title": "College with Trifus and Wuuunda",
-      "published": "2026-11-09T17:42:18Z",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=4OcYSAtE1KA",
-      "thumbnail": "https://i.ytimg.com/vi/4OcYSAtE1KA/maxresdefault.jpg"
-    },
-    {
-      "id": "YpO-GqfspzI",
-      "title": "YOU ARE GOING TO MAKE IT!",
-      "published": "2026-11-09T17:40:42Z",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=YpO-GqfspzI",
-      "thumbnail": "https://i.ytimg.com/vi/YpO-GqfspzI/maxresdefault.jpg"
     }
   ]
 }
